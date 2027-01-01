@@ -49,6 +49,7 @@
 
 ### Full-Time
 
+
 | | Company | Role | Period |
 | :---: | --- | --- | --- |
 | <img src="https://cdn.simpleicons.org/pluralsight/E8C547" height="32" alt="Pluralsight" /> | **Pluralsight** | Site Reliability Engineer | Jan 2024 – Present |
